@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { motion } from "motion/react";
-import { ArrowUpRight, ExternalLink, Github, X } from "lucide-react";
+import { ArrowUpRight, ExternalLink, Github } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -123,7 +123,6 @@ function ProjectCard({ project }: { project: Project }) {
       </article>
 
       <DialogContent
-        showCloseButton={false}
         className="max-h-[88vh] max-w-3xl overflow-y-auto border-glass-border glass-strong p-0"
       >
         <div className="relative aspect-16/9 overflow-hidden">
@@ -139,13 +138,6 @@ function ProjectCard({ project }: { project: Project }) {
             />
           ) : null}
           <div className="absolute inset-0 bg-linear-to-t from-card via-card/40 to-transparent" />
-          <button
-            type="button"
-            onClick={() => document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }))}
-            className="sr-only"
-          >
-            Close
-          </button>
           <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
             <p className="font-display text-xs tabular-nums text-muted-foreground">
               {project.category} · {project.period}
@@ -306,10 +298,6 @@ export function Projects() {
           </Reveal>
         ))}
       </div>
-
-      <span className="sr-only">
-        <X aria-hidden />
-      </span>
     </Section>
   );
 }
