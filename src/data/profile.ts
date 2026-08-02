@@ -19,18 +19,17 @@ export const profile = {
     "Full Stack Developer",
     "AI/ML Engineer",
     "Problem Solver",
-    "Open Source Contributor",
   ],
   tagline: "Building AI-powered products that solve real-world problems.",
   pitch:
     "Final-year B.Tech Computer Science student who ships production-grade software. I build explainable AI systems and full stack platforms that hold up under real users — 5+ deployed projects, measurable performance wins, and 100+ solved algorithmic problems behind them.",
   status: "Open to SDE / AI-ML internships & new-grad roles for 2027",
-  location: "Bhimtal, Uttarakhand, India",
+  location: "Bhowali, Uttarakhand, India",
   email: "nikitamehra767@gmail.com",
-  phone: "+91-7617XXXXXX",
+  phone: "+91-7617580884",
   phoneNote: "TODO_REPLACE: full phone number",
-  resumeUrl: "https://drive.google.com/uc?id=TODO_REPLACE_FILE_ID",
-  resumeViewUrl: "https://drive.google.com/file/d/TODO_REPLACE_FILE_ID/view",
+  resumeUrl: "https://drive.google.com/file/d/181V-EMgDxhX7yJyp0eyjOw09SViSrXFJ/view?usp=sharing",
+  resumeViewUrl: "https://drive.google.com/file/d/181V-EMgDxhX7yJyp0eyjOw09SViSrXFJ/view",
   calendlyUrl: "https://calendly.com/TODO_REPLACE",
   siteUrl: "",
 } as const;
@@ -49,18 +48,18 @@ export type SocialKey =
   | "youtube";
 
 export const socials: { key: SocialKey; label: string; url: string; handle: string }[] = [
-  { key: "github", label: "GitHub", url: "https://github.com/yourusername", handle: "@yourusername" },
+  { key: "github", label: "GitHub", url: "https://github.com/NikitaMehra884", handle: "@NikitaMehra884" },
   {
     key: "linkedin",
     label: "LinkedIn",
-    url: "https://linkedin.com/in/yourusername",
-    handle: "in/yourusername",
+    url: "https://www.linkedin.com/in/nikita-mehra-69a4542b3/",
+    handle: "in/nikita-mehra-69a4542b3/",
   },
   {
     key: "leetcode",
     label: "LeetCode",
-    url: "https://leetcode.com/u/yourusername/",
-    handle: "u/yourusername",
+    url: "https://leetcode.com/u/8xYXJPZ7TR/",
+    handle: "u/8xYXJPZ7TR",
   },
   {
     key: "codeforces",
@@ -101,7 +100,7 @@ export const heroSocialKeys: SocialKey[] = ["github", "linkedin", "leetcode", "x
 
 export const stats = [
   { label: "CGPA", value: 8.11, decimals: 2, suffix: "", note: "B.Tech CSE, GEHU" },
-  { label: "DSA problems solved", value: 100, suffix: "+", note: "LeetCode · CodeChef · Codeforces" },
+  { label: "DSA problems solved", value: 150, suffix: "+", note: "LeetCode · CodeChef · Codeforces" },
   { label: "Projects shipped", value: 5, suffix: "+", note: "AI/ML and full stack, deployed" },
   { label: "Engagement lift", value: 30, suffix: "%", note: "Delivered during internship" },
 ];
@@ -151,7 +150,7 @@ export const about = {
     "Hiking in the Kumaon hills",
   ],
   funFacts: [
-    "I live in Bhimtal — the lake outside my window is a better rubber duck than any rubber duck.",
+    "I live in Bhowali — the lake outside my window is a better rubber duck than any rubber duck.",
     "My first FAISS index was slower than a plain loop. Reading the docs properly fixed it in one line.",
     "I collect Google Cloud Arcade badges the way other people collect stickers.",
     "I refactor UI components for fun, even when nobody asked.",
@@ -539,7 +538,7 @@ export const achievements = [
 export const education = [
   {
     school: "Graphic Era Hill University",
-    place: "Bhimtal, Uttarakhand",
+    place: "Bhowali, Uttarakhand",
     degree: "Bachelor of Technology — Computer Science",
     period: "Aug 2023 – Jul 2027",
     score: "CGPA 8.11",
@@ -584,7 +583,7 @@ export const codingProfiles: {
   {
     key: "leetcode",
     name: "LeetCode",
-    metric: "100+",
+    metric: "150+",
     metricLabel: "problems solved",
     badges: ["Arrays", "Graphs", "DP"],
   },
