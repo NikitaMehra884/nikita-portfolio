@@ -14,7 +14,7 @@ import {
 import { FaLinkedinIn } from "react-icons/fa6";
 import type { SocialKey } from "@/data/profile";
 
-const icons: Record<SocialKey, ComponentType<{ className?: string }>> = {
+const icons: Record<SocialKey, ComponentType<{ className?: string | undefined }>> = {
   github: SiGithub,
   linkedin: FaLinkedinIn,
   leetcode: SiLeetcode,
