@@ -108,7 +108,6 @@
 
 .dark {
   /* Midnight Indigo — #0a0a1a base, #141432 surfaces, #4f46e5 accent */
-  --background: oklch(0.115 0.028 governed, 0.115 0.028 279);
   --background: oklch(0.115 0.028 279);
   --foreground: oklch(0.965 0.008 275);
   --card: oklch(0.185 0.036 280);
