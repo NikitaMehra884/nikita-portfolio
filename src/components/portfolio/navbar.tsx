@@ -157,6 +157,7 @@ export function Navbar() {
 
               <a
                 href={profile.resumeUrl}
+                download="Nikita_Mehra_Resume.pdf"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="mt-4 flex items-center justify-center gap-2 rounded-full bg-linear-to-r from-primary to-primary-glow px-4 py-3.5 font-semibold text-primary-foreground"

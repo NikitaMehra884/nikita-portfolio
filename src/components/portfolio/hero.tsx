@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { ArrowDownToLine, ArrowUpRight, MapPin, Sparkles } from "lucide-react";
 import portrait from "@/assets/portrait.jpg";
-import { heroSocialKeys, profile, socials } from "@/data/profile";
+import { heroSocialKeys, profile, socials, stats } from "@/data/profile";
 import { BrandIcon } from "./brand-icon";
 import { ParticleField } from "./background";
 
@@ -116,6 +116,7 @@ export function Hero() {
             >
               <a
                 href={profile.resumeUrl}
+                download="Nikita_Mehra_Resume.pdf"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-linear-to-r from-primary to-primary-glow px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-elegant transition-transform duration-300 hover:scale-[1.03] active:scale-[0.99]"
@@ -202,7 +203,9 @@ export function Hero() {
               transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               className="absolute -right-3 top-8 rounded-2xl border border-glass-border glass-strong px-4 py-3 shadow-elegant"
             >
-              <p className="font-display text-2xl font-semibold text-foreground">8.11</p>
+              <p className="font-display text-2xl font-semibold text-foreground">
+                {(stats[0]?.value ?? 8.16).toFixed(stats[0]?.decimals ?? 2)}
+              </p>
               <p className="text-[0.7rem] uppercase tracking-widest text-muted-foreground">CGPA</p>
             </motion.div>
           </motion.div>
